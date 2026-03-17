@@ -13,6 +13,7 @@
   "dependencies": {
     "books-ui": "^0.1.32",
     "eventemitter3": "^5.0.1",
+    "gsap": "^3.14.2",
     "phaser": "^3.88.2",
     "react": "18.3.1",
     "react-dom": "18.3.1"
